@@ -169,6 +169,20 @@
       "image": "images/amazon-B0HC3RNRMD.jpg",
       "added": "2026-11-29",
       "fit": "contain"
+    },
+    {
+      "id": "pyra-seasons-wide-leg-pant-black",
+      "name": "Seasons Wide Leg Pant",
+      "store": "PYRA",
+      "color": "Black",
+      "category": "pants",
+      "size": "Medium",
+      "sizeNote": "Relaxed fit, extended leg length. Medium fits 30–33 waist.",
+      "price": "A$119",
+      "priceNote": "On sale, was A$170 (Australian dollars)",
+      "url": "https://www.pyraelements.com/products/seasons-wide-leg-pant-black?variant=44889073909942",
+      "image": "images/pyra-seasons-wide-leg-pant-black.jpg",
+      "added": "2026-11-29"
     }
   ]
 }
