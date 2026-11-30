@@ -141,6 +141,34 @@
       "url": "https://www.williams-sonoma.com/products/williams-sonoma-stainless-steel-ice-cube-tray/",
       "image": "images/ws-stainless-ice-cube-tray.jpg",
       "added": "2026-11-29"
+    },
+    {
+      "id": "amazon-B09VLJQRZN",
+      "name": "Shoe Trees for Sneakers, Adjustable Plastic Men's Shoe Shapers (4 Pairs)",
+      "store": "Amazon (WOCTDTHW)",
+      "color": "Black",
+      "category": "other",
+      "size": "",
+      "sizeNote": "4 pairs. Adjustable, fits men's shoe sizes 9–12.",
+      "price": "$16.14",
+      "url": "https://www.amazon.com/dp/B09VLJQRZN",
+      "image": "images/amazon-B09VLJQRZN.jpg",
+      "added": "2026-11-29",
+      "fit": "contain"
+    },
+    {
+      "id": "amazon-B0HC3RNRMD",
+      "name": "Berry Washing Bowl, Ceramic Berry Bowl with Holes",
+      "store": "Amazon (Aeviko)",
+      "color": "Blue",
+      "category": "other",
+      "size": "",
+      "sizeNote": "",
+      "price": "$32.98",
+      "url": "https://www.amazon.com/dp/B0HC3RNRMD",
+      "image": "images/amazon-B0HC3RNRMD.jpg",
+      "added": "2026-11-29",
+      "fit": "contain"
     }
   ]
 }
