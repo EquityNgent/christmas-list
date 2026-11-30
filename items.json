@@ -1,0 +1,105 @@
+{
+  "owner": "Nedrick",
+  "updated": "2026-11-29",
+  "sizes": {
+    "shirts": "Medium",
+    "longSleeves": "Large",
+    "shoes": "12",
+    "pants": "32/34 or Medium"
+  },
+  "items": [
+    {
+      "id": "jcrew-cx835",
+      "name": "Relaxed-fit double-pleated side-tab trouser in wool blend",
+      "store": "J.Crew",
+      "color": "Dark Charcoal Grey Done",
+      "category": "pants",
+      "size": "32/34",
+      "sizeNote": "Pick 32x34 at checkout",
+      "price": "$188",
+      "url": "https://www.jcrew.com/p/mens/categories/clothing/pants-and-chinos/trouser/relaxed-fit-double-pleated-side-tab-trouser-in-wool-blend/CX835?color_name=dark-charcoal-grey-done",
+      "image": "images/jcrew-cx835.jpg",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "jcrew-cw972",
+      "name": "High-rise relaxed-fit creased denim trouser",
+      "store": "J.Crew",
+      "color": "Dark Rinse",
+      "category": "pants",
+      "size": "32",
+      "sizeNote": "Waist 32 (34 inseam if offered)",
+      "price": "$168",
+      "url": "https://www.jcrew.com/p/mens/categories/clothing/jeans/classic-straight/high-rise-relaxed-fit-creased-denim-trouser/CW972?color_name=dark-rinse",
+      "image": "images/jcrew-cw972.jpg",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "af-anorak-63490735",
+      "name": "Anorak Jacket",
+      "store": "Abercrombie & Fitch",
+      "color": "Nautical Blue",
+      "category": "jacket",
+      "size": "Medium",
+      "sizeNote": "",
+      "price": "$80",
+      "priceNote": "On sale, was $160",
+      "url": "https://www.abercrombie.com/shop/us/p/anorak-jacket-63490735?seq=01",
+      "image": "images/af-anorak.jpg",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "akimbo-slawn-zip",
+      "name": "Slawn Clown Zip-Up Hoodie",
+      "store": "Akimbo Club",
+      "color": "Slawn all-over print",
+      "category": "longSleeves",
+      "size": "Large",
+      "sizeNote": "Relaxed / boxy fit, true to size",
+      "price": "$128",
+      "url": "https://akimbo.us/products/zip-up-hoodie-slawn-aop?variant=42641087627312",
+      "image": "images/akimbo-slawn-zip.jpg",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "f1-hamilton-2013-hungary",
+      "name": "Lewis Hamilton 2013 'First Win' Bodywork & Photo, Hungarian GP",
+      "store": "F1 Authentics",
+      "color": "Framed race-used bodywork + photo",
+      "category": "other",
+      "size": "",
+      "sizeNote": "",
+      "price": "$588",
+      "url": "https://us.f1authentics.com/products/lewis-hamilton-2013-first-win-bodywork-photo-collage-hungarian-gp-1?variant=44125587308741",
+      "image": "images/f1-hamilton-2013.jpg",
+      "added": "2026-11-29",
+      "fit": "contain"
+    },
+    {
+      "id": "end-aj1-iq5495-005",
+      "name": "Air Jordan 1 High OG Sneaker",
+      "store": "END. Clothing",
+      "color": "Black, Royal & White (IQ5495-005)",
+      "category": "shoes",
+      "size": "US 12",
+      "sizeNote": "END. lists UK sizes: US 12 = UK 11 (linked)",
+      "price": "$185",
+      "url": "https://www.endclothing.com/en-us/products/air-jordan-1-high-og-sneaker-iq5495-005?variant=54946633285970",
+      "image": "images/end-aj1-iq5495-005.jpg",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "stussy-115991-fur-vest",
+      "name": "Reversible Fur Vest",
+      "store": "Stüssy",
+      "color": "Natural",
+      "category": "jacket",
+      "size": "Medium",
+      "sizeNote": "Relaxed fit, unisex. Reversible: leather / faux fur.",
+      "price": "$550",
+      "url": "https://www.stussy.com/products/115991-fur-vest-natural?variant=42679542317152",
+      "image": "images/stussy-115991-fur-vest.jpg",
+      "added": "2026-11-29"
+    }
+  ]
+}
