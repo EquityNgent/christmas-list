@@ -100,6 +100,47 @@
       "url": "https://www.stussy.com/products/115991-fur-vest-natural?variant=42679542317152",
       "image": "images/stussy-115991-fur-vest.jpg",
       "added": "2026-11-29"
+    },
+    {
+      "id": "ws-breville-tamp-mat",
+      "name": "Breville the Counter Save Tamp Mat",
+      "store": "Williams Sonoma",
+      "color": "Black",
+      "category": "other",
+      "size": "",
+      "sizeNote": "",
+      "price": "$21.95",
+      "url": "https://www.williams-sonoma.com/products/breville-the-counter-saver-tamp-mat/",
+      "image": "images/ws-breville-tamp-mat.jpg",
+      "added": "2026-11-29",
+      "fit": "contain"
+    },
+    {
+      "id": "ws-le-creuset-round-wide-dutch-oven",
+      "name": "Le Creuset Signature Enameled Cast Iron Round Wide Dutch Oven",
+      "store": "Williams Sonoma",
+      "color": "",
+      "category": "other",
+      "size": "",
+      "sizeNote": "Comes in many colors. Pick a color and size on the page.",
+      "price": "$219.95",
+      "priceNote": "Price for the 3½-qt size, on sale (was $355). Other sizes may cost more.",
+      "url": "https://www.williams-sonoma.com/products/le-creuset-signature-round-wide-dutch-oven/",
+      "image": "images/ws-le-creuset-round-wide-dutch-oven.jpg",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "ws-stainless-ice-cube-tray",
+      "name": "Williams Sonoma Stainless-Steel Ice Cube Tray",
+      "store": "Williams Sonoma",
+      "color": "Stainless steel",
+      "category": "other",
+      "size": "",
+      "sizeNote": "",
+      "price": "$34.95",
+      "url": "https://www.williams-sonoma.com/products/williams-sonoma-stainless-steel-ice-cube-tray/",
+      "image": "images/ws-stainless-ice-cube-tray.jpg",
+      "added": "2026-11-29"
     }
   ]
 }
