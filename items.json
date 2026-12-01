@@ -270,6 +270,48 @@
       "image": "images/apmex-316705.jpg",
       "added": "2026-12-01",
       "fit": "contain"
+    },
+    {
+      "id": "amazon-B0G8FZ69MK",
+      "name": "35mm Film Negative Storage Binder Kit with 30 Clear Sleeves",
+      "store": "Amazon (Zofly)",
+      "color": "Black, with 30 sleeves",
+      "category": "other",
+      "size": "",
+      "sizeNote": "Holds 1,260 frames.",
+      "price": "$24.99",
+      "url": "https://www.amazon.com/dp/B0G8FZ69MK",
+      "image": "images/amazon-B0G8FZ69MK.jpg",
+      "added": "2026-12-01",
+      "fit": "contain"
+    },
+    {
+      "id": "amazon-B0H37LMPQ8",
+      "name": "Kodak Gold 200 35mm Color Negative Film, 6-Pack + Microfiber Cloth",
+      "store": "Amazon (KODAK)",
+      "color": "",
+      "category": "other",
+      "size": "",
+      "sizeNote": "6 rolls, 24 exposures each, ISO 200.",
+      "price": "$59.99",
+      "url": "https://www.amazon.com/dp/B0H37LMPQ8",
+      "image": "images/amazon-B0H37LMPQ8.jpg",
+      "added": "2026-12-01",
+      "fit": "contain"
+    },
+    {
+      "id": "amazon-B0B42B6NZF",
+      "name": "Clear Stackable Shoe Organizer with Magnetic Door",
+      "store": "Amazon (7 code)",
+      "color": "White, 6 boxes",
+      "category": "other",
+      "size": "",
+      "sizeNote": "Each box 13.5\" x 10.5\" x 7.2\".",
+      "price": "$49.95",
+      "url": "https://www.amazon.com/dp/B0B42B6NZF",
+      "image": "images/amazon-B0B42B6NZF.jpg",
+      "added": "2026-12-01",
+      "fit": "contain"
     }
   ]
 }
