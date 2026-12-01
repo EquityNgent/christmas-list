@@ -99,6 +99,18 @@ window.CLAIMS_CONFIG = {
   "ebay-398222264923": {
    "id": "T9dMj3YJjguUo8",
    "key": "VL5Jj4cVMlSjSXe-LUlXBgOMaJRgkyId"
+  },
+  "ebay-147682663879": {
+   "id": "f6APCLotsncLhQ",
+   "key": "KvyWVHkQlsfAWXMpiRpr0rokvXNRqSgs"
+  },
+  "ebay-820411097860": {
+   "id": "gryh8Gf6xwuoHq",
+   "key": "GAlJk-MrH8zjq1JX44eSDJjs-3WI4z3S"
+  },
+  "ebay-178542450754": {
+   "id": "13CKwLKNYwaPbH",
+   "key": "ZSHuMdDjvwEOvYv29xr8rli4Kv5epzck"
   }
  }
 };
