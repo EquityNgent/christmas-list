@@ -1,6 +1,6 @@
 {
   "owner": "Nedrick",
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "sizes": {
     "shirts": "Medium",
     "longSleeves": "Large",
@@ -183,6 +183,78 @@
       "url": "https://www.pyraelements.com/products/seasons-wide-leg-pant-black?variant=44889073909942",
       "image": "images/pyra-seasons-wide-leg-pant-black.jpg",
       "added": "2026-11-29"
+    },
+    {
+      "id": "amazon-B09N6LG6NZ",
+      "name": "Gua Sha Facial Tool and Face Roller Set (Stainless Steel)",
+      "store": "Amazon (Yeamon)",
+      "color": "Silver",
+      "category": "other",
+      "size": "",
+      "sizeNote": "",
+      "price": "$21.99",
+      "url": "https://www.amazon.com/dp/B09N6LG6NZ",
+      "image": "images/amazon-B09N6LG6NZ.jpg",
+      "added": "2026-12-01",
+      "fit": "contain"
+    },
+    {
+      "id": "amazon-B0FX3BBXYR",
+      "name": "Dr.Jart+ Cryo Rubber Cooling Face Mask with Serum Ampoule",
+      "store": "Amazon (Dr.Jart+)",
+      "color": "New Formula - Moisturizing Mask",
+      "category": "other",
+      "size": "",
+      "sizeNote": "1 mask (travel size)",
+      "price": "$11.55",
+      "priceNote": "List price $16.50",
+      "url": "https://www.amazon.com/dp/B0FX3BBXYR",
+      "image": "images/amazon-B0FX3BBXYR.jpg",
+      "added": "2026-12-01",
+      "fit": "contain"
+    },
+    {
+      "id": "amazon-B00NR1YQHM",
+      "name": "Neutrogena Hydro Boost Water Gel Moisturizer",
+      "store": "Amazon (Neutrogena)",
+      "color": "",
+      "category": "other",
+      "size": "",
+      "sizeNote": "1.7 oz",
+      "price": "$13.99",
+      "priceNote": "List price $26.79",
+      "url": "https://www.amazon.com/dp/B00NR1YQHM",
+      "image": "images/amazon-B00NR1YQHM.jpg",
+      "added": "2026-12-01",
+      "fit": "contain"
+    },
+    {
+      "id": "amazon-B0CYTL611N",
+      "name": "Contigo Autoseal West Loop Vacuum-Insulated Travel Mug",
+      "store": "Amazon (Contigo)",
+      "color": "Sake",
+      "category": "other",
+      "size": "",
+      "sizeNote": "20 oz",
+      "price": "$28.08",
+      "url": "https://www.amazon.com/dp/B0CYTL611N",
+      "image": "images/amazon-B0CYTL611N.jpg",
+      "added": "2026-12-01",
+      "fit": "contain"
+    },
+    {
+      "id": "amazon-B0H1VGRSL8",
+      "name": "Scented Candle Gift Set for Men, 6 Pack",
+      "store": "Amazon (MKCLDE)",
+      "color": "",
+      "category": "other",
+      "size": "",
+      "sizeNote": "42 oz total. Lavender Woods, Cardamom & Orris, Vintage Oak, Vintage Leather, Smoke & Vanilla, Amber.",
+      "price": "$29.99",
+      "url": "https://www.amazon.com/dp/B0H1VGRSL8",
+      "image": "images/amazon-B0H1VGRSL8.jpg",
+      "added": "2026-12-01",
+      "fit": "contain"
     }
   ]
 }
