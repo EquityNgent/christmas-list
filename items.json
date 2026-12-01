@@ -255,6 +255,21 @@
       "image": "images/amazon-B0H1VGRSL8.jpg",
       "added": "2026-12-01",
       "fit": "contain"
+    },
+    {
+      "id": "apmex-316705",
+      "name": "2026 1 oz American Silver Eagle Coin BU",
+      "store": "APMEX",
+      "color": "",
+      "category": "other",
+      "size": "",
+      "sizeNote": "",
+      "price": "$63.62",
+      "priceNote": "Per coin for 1–19 by card/PayPal ($61.08 by check/wire). Price follows the silver spot price and drops at higher quantities.",
+      "url": "https://www.apmex.com/product/316705/2026-1-oz-american-silver-eagle-coin-bu",
+      "image": "images/apmex-316705.jpg",
+      "added": "2026-12-01",
+      "fit": "contain"
     }
   ]
 }
