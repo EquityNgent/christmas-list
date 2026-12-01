@@ -61,3 +61,17 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:10px 20px 40p
 @media (min-width:960px){.grid{grid-template-columns:repeat(3,1fr)}}
 @media (hover:hover){.btn:hover{background:var(--red-2)}.card:hover{box-shadow:0 10px 28px rgba(90,20,24,.12)}}
 .body>*:nth-last-child(2){margin-bottom:12px}
+/* ---- claims ---- */
+.claim{margin-top:10px}
+.claim-btn{width:100%;font:inherit;font-weight:600;font-size:15px;padding:11px 14px;border-radius:12px;cursor:pointer;
+  background:var(--green);color:#fff;border:0}
+.claim-btn.ghost{background:transparent;color:var(--green);border:1.5px solid var(--green)}
+.claim-btn:disabled{opacity:.55;cursor:default}
+.claim-note{margin:0 0 8px;font-size:14px;text-align:center;color:var(--muted)}
+.claim-note.mine{color:var(--green);font-weight:600}
+.claim-help,.owner-note{margin:-4px 2px 14px;font-size:13.5px;color:var(--muted)}
+.claimed-tag{display:none;position:absolute;top:12px;right:12px;background:var(--gold);color:#3b2a06;font-size:12.5px;
+  font-weight:700;padding:5px 10px;border-radius:999px;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+.card.is-claimed .claimed-tag{display:block}
+.card.is-claimed .photo img{filter:grayscale(.85);opacity:.6}
+.card.is-claimed .btn{background:#b9aea4}
