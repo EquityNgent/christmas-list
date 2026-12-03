@@ -111,6 +111,22 @@ window.CLAIMS_CONFIG = {
   "ebay-178542450754": {
    "id": "13CKwLKNYwaPbH",
    "key": "ZSHuMdDjvwEOvYv29xr8rli4Kv5epzck"
+  },
+  "amazon-0691238405": {
+   "id": "SXQEyhfnIGMkH7",
+   "key": "gmlW2wu9bk2YjnYTI8GN4odpv5vm3ww7"
+  },
+  "amazon-0691003548": {
+   "id": "OIHj5wZt_DRirs",
+   "key": "1fJgSTdaR-L-jcLeJajvjMujnG91Gav7"
+  },
+  "amazon-B000V7J82S": {
+   "id": "PCAWxCA-zyrDsy",
+   "key": "WUxZ_2QfjE4oxtPeWYDGcsTmvdbkQUne"
+  },
+  "amazon-B0CYVWQL9T": {
+   "id": "MjtHzphZigTpgH",
+   "key": "LG27AU9st3tR-Y8oUCIl7YbNAiaL4-r_"
   }
  }
 };

@@ -1,6 +1,6 @@
 {
   "owner": "Nedrick",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "sizes": {
     "shirts": "Medium",
     "longSleeves": "Large",
@@ -386,6 +386,65 @@
       "url": "https://www.ebay.com/itm/178542450754",
       "image": "images/ebay-178542450754.jpg",
       "added": "2026-12-01",
+      "fit": "contain"
+    },
+    {
+      "id": "amazon-0691238405",
+      "name": "A Monetary and Fiscal History of the United States, 1961–2021, by Alan S. Blinder",
+      "store": "Amazon (Princeton University Press)",
+      "color": "",
+      "category": "other",
+      "size": "",
+      "sizeNote": "Paperback.",
+      "price": "$12.04",
+      "priceNote": "List price $24.95",
+      "url": "https://www.amazon.com/dp/0691238405",
+      "image": "images/amazon-0691238405.jpg",
+      "added": "2026-12-03",
+      "fit": "contain"
+    },
+    {
+      "id": "amazon-0691003548",
+      "name": "A Monetary History of the United States, 1867–1960, by Milton Friedman and Anna Jacobson Schwartz",
+      "store": "Amazon (Princeton University Press)",
+      "color": "",
+      "category": "other",
+      "size": "",
+      "sizeNote": "Paperback.",
+      "price": "$60.30",
+      "priceNote": "List price $75.00",
+      "url": "https://www.amazon.com/dp/0691003548",
+      "image": "images/amazon-0691003548.jpg",
+      "added": "2026-12-03",
+      "fit": "contain"
+    },
+    {
+      "id": "amazon-B000V7J82S",
+      "name": "Legend, by Bob Marley & The Wailers",
+      "store": "Amazon",
+      "color": "",
+      "category": "other",
+      "size": "",
+      "sizeNote": "Vinyl.",
+      "price": "$24.99",
+      "priceNote": "List price $29.99",
+      "url": "https://www.amazon.com/dp/B000V7J82S",
+      "image": "images/amazon-B000V7J82S.jpg",
+      "added": "2026-12-03",
+      "fit": "contain"
+    },
+    {
+      "id": "amazon-B0CYVWQL9T",
+      "name": "The Best of Sade",
+      "store": "Amazon (Sade)",
+      "color": "",
+      "category": "other",
+      "size": "",
+      "sizeNote": "Vinyl. Sold by wpdvd, ships from Amazon. Only 1 left when checked.",
+      "price": "$35.98",
+      "url": "https://www.amazon.com/dp/B0CYVWQL9T",
+      "image": "images/amazon-B0CYVWQL9T.jpg",
+      "added": "2026-12-03",
       "fit": "contain"
     }
   ]
