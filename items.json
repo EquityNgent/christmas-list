@@ -89,20 +89,6 @@
       "added": "2026-11-29"
     },
     {
-      "id": "ws-breville-tamp-mat",
-      "name": "Breville the Counter Save Tamp Mat",
-      "store": "Williams Sonoma",
-      "color": "Black",
-      "category": "other",
-      "size": "",
-      "sizeNote": "",
-      "price": "$21.95",
-      "url": "https://www.williams-sonoma.com/products/breville-the-counter-saver-tamp-mat/",
-      "image": "images/ws-breville-tamp-mat.jpg",
-      "added": "2026-11-29",
-      "fit": "contain"
-    },
-    {
       "id": "ws-le-creuset-round-wide-dutch-oven",
       "name": "Le Creuset Signature Enameled Cast Iron Round Wide Dutch Oven",
       "store": "Williams Sonoma",

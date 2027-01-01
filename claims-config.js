@@ -24,10 +24,6 @@ window.CLAIMS_CONFIG = {
    "id": "w_fBkpgukNH1y_",
    "key": "RBVHVQMCuGga5p5K_8GdJFW3oYTxuQXJ"
   },
-  "ws-breville-tamp-mat": {
-   "id": "ry79AUJDoQlFZO",
-   "key": "CuWFU47Bg69nhQsEa1jtZjE8U1rTy7UK"
-  },
   "ws-le-creuset-round-wide-dutch-oven": {
    "id": "VT8roIZqSrZXxn",
    "key": "udynH4vDalML2QMj56yuiV1e4oxI40XC"
