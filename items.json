@@ -1,6 +1,6 @@
 {
   "owner": "Nedrick",
-  "updated": "2026-12-03",
+  "updated": "2027-01-01",
   "sizes": {
     "shirts": "Medium",
     "longSleeves": "Large",
@@ -8,6 +8,20 @@
     "pants": "32/34 or Medium"
   },
   "items": [
+    {
+      "id": "cojp-kapital-bandana-keel-weaving-vest",
+      "name": "Kapital Bandana Transfer Nylon Keel Weaving Vest",
+      "store": "COJP Gallery",
+      "color": "Dark Navy",
+      "category": "jacket",
+      "size": "Confirm (M equivalent)",
+      "sizeNote": "Reversible. Kapital offers sizes 1–4; the store lists measurements only, so confirm the Medium equivalent before buying.",
+      "price": "$1,550",
+      "url": "https://www.cojpgallery.com/products/kapital-bandana-transfer-nylon-keel-weaving-vest?variant=43039559319588",
+      "image": "images/cojp-kapital-bandana-keel-weaving-vest.jpg",
+      "added": "2027-01-01",
+      "fit": "contain"
+    },
     {
       "id": "jcrew-cx835",
       "name": "Relaxed-fit double-pleated side-tab trouser in wool blend",
@@ -32,20 +46,6 @@
       "price": "$168",
       "url": "https://www.jcrew.com/p/mens/categories/clothing/jeans/classic-straight/high-rise-relaxed-fit-creased-denim-trouser/CW972?color_name=dark-rinse",
       "image": "images/jcrew-cw972.jpg",
-      "added": "2026-11-29"
-    },
-    {
-      "id": "af-anorak-63490735",
-      "name": "Anorak Jacket",
-      "store": "Abercrombie & Fitch",
-      "color": "Nautical Blue",
-      "category": "jacket",
-      "size": "Medium",
-      "sizeNote": "",
-      "price": "$80",
-      "priceNote": "On sale, was $160",
-      "url": "https://www.abercrombie.com/shop/us/p/anorak-jacket-63490735?seq=01",
-      "image": "images/af-anorak.jpg",
       "added": "2026-11-29"
     },
     {
@@ -74,19 +74,6 @@
       "image": "images/f1-hamilton-2013.jpg",
       "added": "2026-11-29",
       "fit": "contain"
-    },
-    {
-      "id": "end-aj1-iq5495-005",
-      "name": "Air Jordan 1 High OG Sneaker",
-      "store": "END. Clothing",
-      "color": "Black, Royal & White (IQ5495-005)",
-      "category": "shoes",
-      "size": "US 12",
-      "sizeNote": "END. lists UK sizes: US 12 = UK 11 (linked)",
-      "price": "$185",
-      "url": "https://www.endclothing.com/en-us/products/air-jordan-1-high-og-sneaker-iq5495-005?variant=54946633285970",
-      "image": "images/end-aj1-iq5495-005.jpg",
-      "added": "2026-11-29"
     },
     {
       "id": "stussy-115991-fur-vest",
@@ -183,20 +170,6 @@
       "url": "https://www.pyraelements.com/products/seasons-wide-leg-pant-black?variant=44889073909942",
       "image": "images/pyra-seasons-wide-leg-pant-black.jpg",
       "added": "2026-11-29"
-    },
-    {
-      "id": "amazon-B09N6LG6NZ",
-      "name": "Gua Sha Facial Tool and Face Roller Set (Stainless Steel)",
-      "store": "Amazon (Yeamon)",
-      "color": "Silver",
-      "category": "other",
-      "size": "",
-      "sizeNote": "",
-      "price": "$21.99",
-      "url": "https://www.amazon.com/dp/B09N6LG6NZ",
-      "image": "images/amazon-B09N6LG6NZ.jpg",
-      "added": "2026-12-01",
-      "fit": "contain"
     },
     {
       "id": "amazon-B0FX3BBXYR",
