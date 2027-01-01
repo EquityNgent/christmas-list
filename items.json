@@ -173,21 +173,6 @@
       "fit": "contain"
     },
     {
-      "id": "amazon-B00NR1YQHM",
-      "name": "Neutrogena Hydro Boost Water Gel Moisturizer",
-      "store": "Amazon (Neutrogena)",
-      "color": "",
-      "category": "other",
-      "size": "",
-      "sizeNote": "1.7 oz",
-      "price": "$13.99",
-      "priceNote": "List price $26.79",
-      "url": "https://www.amazon.com/dp/B00NR1YQHM",
-      "image": "images/amazon-B00NR1YQHM.jpg",
-      "added": "2026-12-01",
-      "fit": "contain"
-    },
-    {
       "id": "amazon-B0CYTL611N",
       "name": "Contigo Autoseal West Loop Vacuum-Insulated Travel Mug",
       "store": "Amazon (Contigo)",

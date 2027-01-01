@@ -48,10 +48,6 @@ window.CLAIMS_CONFIG = {
    "id": "jLP6RNZjUJuQt4",
    "key": "1rWgQJur68hCEJ4_5Yj0IF0WXXm5fRVp"
   },
-  "amazon-B00NR1YQHM": {
-   "id": "KOxWhu-DhQS-Og",
-   "key": "JIzC-TcThU7omDD8ZdxpnwEL7TYUC7vI"
-  },
   "amazon-B0CYTL611N": {
    "id": "UO1CCJeQvHHkkT",
    "key": "HW5PIvHmnjTuLxnocNKpC6LpSHybyT61"
