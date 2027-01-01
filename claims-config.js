@@ -72,10 +72,6 @@ window.CLAIMS_CONFIG = {
    "id": "ia9HtaL-0YoTFr",
    "key": "PWNibjc_h3fSzevSVzuF82hQC7lcuLeQ"
   },
-  "ebay-407389085092": {
-   "id": "QIJKxBlH76UdOK",
-   "key": "jVkvCbq2oD_9ndKhD5rquHtLoKdzsN-A"
-  },
   "ebay-398222264923": {
    "id": "S3KdqDrdp9c0Gs",
    "key": "MIjV_06kSc2FXlSFD6U4ZNPDtC41Enaw"
