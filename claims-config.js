@@ -107,6 +107,10 @@ window.CLAIMS_CONFIG = {
   "cojp-kapital-bandana-keel-weaving-vest": {
    "id": "MAmst65ynDA1TT",
    "key": "kXVBBXH854iTxcuc9TNE_-PqhCMMNpUm"
+  },
+  "cojp-kapital-french-cross-linen-kesa-scarf": {
+   "id": "vhVvtlWgspoN87",
+   "key": "72Ga5FGXwC-5e6OhELwa9U1j-T7aCFcZ"
   }
  }
 };
